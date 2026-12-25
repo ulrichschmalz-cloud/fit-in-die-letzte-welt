@@ -1,6 +1,4 @@
-## [▶ Spiel starten](https://ulrichschmalz-cloud.github.io/fit-in-die-letzte-welt/spiel.html)
-
-[Manual (PDF)](https://ulrichschmalz-cloud.github.io/fit-in-die-letzte-welt/Manual%20Die%## [▶ Interaktive Übungen starten](https://ulrichschmalz-cloud.github.io/fit-in-die-letzte-welt/)
+[Manual (PDF)](https://ulrichschmalz-cloud.github.io/fit-in-die-letzte-welt/Manual%20Die%20letzte%20Welt.pdf) | [Brettspiel (PDF)](https://ulrichschmalz-cloud.github.io/fit-in-die-letzte-welt/Brettspiel%20Die%20letzte%20Welt.pdf)# [▶ Spiel starten](https://ulrichschmalz-cloud.github.io/fit-in-die-letzte-welt/spiel.html)
 
 [Arbeitsheft öffnen (PDF)](https://ulrichschmalz-cloud.github.io/fit-in-die-letzte-welt/Die-letzte-Welt_Arbeitsheft.pdf)# Die letzte Welt
 
